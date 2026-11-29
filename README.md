@@ -7,7 +7,7 @@ End-to-end retail demand forecasting and ABC-XYZ inventory classification model 
 Proyek ini merupakan model analisis rantai pasok (*Supply Chain*) end-to-end berbasis Microsoft Excel yang menggabungkan **klasifikasi inventory ABC-XYZ** dan **peramalan permintaan dinamis (*Best-Fit Demand Forecasting*)** pada Store #1 (Januari 2013 - Juli 2017).
 
 * **Sumber Data:** Corporacion Favorita Grocery Sales Datasets (Kaggle - agregasi bulanan untuk 33 kategori produk (*family*) pada Store #1 (Januari 2013 - Juli).
-** Dataset Mentah: (https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data)**
+**Dataset Mentah: (https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data)**
 * **[Unduh FILE Excel Utama ('Demand_Forecasting_dan_ABC_XYZ_Analysis.xlsx')](./Demand_Forecasting_dan_ABC_XYZ_Analysis.xlsx)**
 * **Tools:** Microsoft Excel (Power Query, Dynamic Array Formulas, SUMIFS, AVERAGEIFS, STDEV.S, VLOOKUP, INDEX-MATCH, OFFSET, ABS, Data Validation, & Dynamic Charts).
 ## Cara menggunakan File Excel
@@ -21,10 +21,10 @@ Proyek ini merupakan model analisis rantai pasok (*Supply Chain*) end-to-end ber
 ## Preview Model & Dashboard
 
 ### Interactive Best-Fit Forecasting Dashboard
-![Dashboard Preview]](images/dashboard_preview.png)
+![Dashboard Preview](images/dashboard_preview.png)
 
 ### Matriks Klasifikasi ABC-XYZ (33 Kategori Produk)
-![ABC-XYZ Analysis]](images/abc_xyz_matrix.png)
+![ABC-XYZ Analysis](images/abc_xyz_matrix.png)
 
 ---
 
