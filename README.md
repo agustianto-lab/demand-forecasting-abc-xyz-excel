@@ -7,14 +7,24 @@ End-to-end retail demand forecasting and ABC-XYZ inventory classification model 
 Proyek ini merupakan model analisis rantai pasok (*Supply Chain*) end-to-end berbasis Microsoft Excel yang menggabungkan **klasifikasi inventory ABC-XYZ** dan **peramalan permintaan dinamis (*Best-Fit Demand Forecasting*)** pada Store #1 (Januari 2013 - Juli 2017).
 
 * **Sumber Data:** Corporacion Favorita Grocery Sales Datasets (Kaggle - agregasi bulanan untuk 33 kategori produk (*family*) pada Store #1 (Januari 2013 - Juli).
-  **(https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data)**
-* **[Unduh FILE Excel Utama ('Demand_Forecasting_dan_ABC_XYZ_Analysis.xlsx')]**
+** Dataset Mentah: (https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data)**
+* **[Unduh FILE Excel Utama ('Demand_Forecasting_dan_ABC_XYZ_Analysis.xlsx')](./Demand_Forecasting_dan_ABC_XYZ_Analysis.xlsx)**
 * **Tools:** Microsoft Excel (Power Query, Dynamic Array Formulas, SUMIFS, AVERAGEIFS, STDEV.S, VLOOKUP, INDEX-MATCH, OFFSET, ABS, Data Validation, & Dynamic Charts).
 ## Cara menggunakan File Excel
 1. Unduh File 'Demand_Forecasting_dan_AB_XYZ_Analysis.xlsx'.
 2. Buka di Microsoft Excel dan klik **Enable Content** jika muncul peringatan keamanan data.
 3. Pada *sheet* **'Dashboard**, klik sel **Pilih Kategori ('B1')** untuk mengganti salah satu dari 33 kategori produk - seluruh tabel proyeksi, nilai MAPE, *Best-Fit Method*, Segmen ABC-XYZ, dan grafik tren akan diperbarui secara otomatis.
 4. Anda juga dapat mengubah nilai **Periode MA ('I1')** dan **Alpha ('I2')** untuk mensimulasikan sensitifitas parameter peramalan (forecasting).
+
+---
+
+## Preview Model & Dashboard
+
+### Interactive Best-Fit Forecasting Dashboard
+![Dashboard Preview]](images/dashboard_preview.png)
+
+### Matriks Klasifikasi ABC-XYZ (33 Kategori Produk)
+![ABC-XYZ Analysis]](images/abc_xyz_matrix.png)
 
 ---
 
