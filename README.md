@@ -26,10 +26,10 @@ Proyek ini merupakan model analisis rantai pasok (*Supply Chain*) end-to-end ber
 ![ABC-XYZ Analysis](images/abc_xyz_matrix.png)
 
 ### Kebijakan Stok & Simulasi What-If ('Inventory Policy')
-![ABC-XYZ Analysis](images/inventory_policy.png)
+![Inventory Policy](images/inventory_policy.png)
 
 ### Pemantauan Umur Stok & Kedaluwarsa ('Inventory Aging')
-![ABC-XYZ Analysis](images/inventory_aging.png)
+![Inventory Aging](images/inventory_aging.png)
 
 ---
 
